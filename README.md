@@ -20,6 +20,10 @@ npm run dev -- --host
 
 > iPhone 的語音與 PWA 安裝最好以 HTTPS 網址測試；本機 HTTP 僅適合檢查版面與基本操作。
 
+## 手機簡報遙控器（Windows Chrome ＋ iPhone Safari）
+
+使用同一個區域網路，從 iPhone 操作 Windows 上指定的 Google Slides 投影分頁。這個模組獨立啟動，安裝、連線和測試方式見 [手機簡報遙控器說明](remote/README.md)。
+
 ## 生產建置
 
 ```powershell

@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Mic Cue 簡報遙控",
+  "version": "1.0.0",
+  "description": "將 Mic Cue 本機遙控指令送到指定的 Google Slides 投影分頁。",
+  "action": { "default_title": "指定目前的 Google Slides 分頁" },
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["https://docs.google.com/presentation/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["http://127.0.0.1/*"],
+    "js": ["bridge.js"],
+    "run_at": "document_start"
+  }]
+}

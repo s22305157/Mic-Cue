@@ -1,0 +1,53 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #101218;
+  color: #fff;
+  -webkit-text-size-adjust: 100%;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1, p { margin: 0; }
+button {
+  font: inherit;
+  color: inherit;
+  background: #293549;
+  border: 2px solid #94aacb;
+  border-radius: 16px;
+  touch-action: manipulation;
+}
+button:focus-visible { outline: 4px solid #fbdb55; outline-offset: 4px; }
+button:disabled { opacity: .43; }
+button:not(:disabled):active { background: #d3e4ff; color: #111923; }
+.phone {
+  display: grid;
+  grid-template-rows: auto minmax(min-content, 1fr) auto;
+  min-height: 100vh;
+  min-height: 100dvh;
+  gap: clamp(10px, 2.2vh, 20px);
+  padding: max(12px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right))
+    max(10px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
+}
+.phone header { display: flex; gap: 4px 12px; flex-wrap: wrap; align-items: baseline; justify-content: space-between; }
+.phone h1 { font-size: clamp(20px, 5vw, 27px); }
+#status { font-weight: 700; color: #ffe183; }
+#status[data-ready="true"] { color: #8ff1bd; }
+.phone main { display: grid; grid-template-rows: minmax(0, 2fr) minmax(0, 1fr); gap: clamp(12px, 3vh, 26px); }
+.pages, .audio { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 4vw, 28px); }
+.phone button { font-weight: 800; min-height: 68px; padding: 6px; user-select: none; -webkit-user-select: none; }
+.phone button[aria-disabled="true"] { cursor: wait; }
+.pages button { min-height: 112px; font-size: clamp(27px, 8vw, 60px); }
+.pages button span { display: block; font-size: 1.6em; line-height: 1; }
+.pages button[data-action="next"] { color: #0b1b13; background: #8ff1bd; border-color: #d1ffe4; }
+.audio button { font-size: clamp(19px, 5vw, 34px); }
+.audio span { display: block; margin-bottom: 4px; }
+.phone footer { min-height: 1.5em; font-size: clamp(13px, 3.5vw, 16px); line-height: 1.4; color: #e0e8f6; }
+.desktop { max-width: 680px; padding: 28px; margin: auto; }
+.desktop > * { margin-block: 0 15px; }
+.desktop button { padding: 12px; }
+.desktop li + li { margin-top: 6px; }
+@media (orientation: landscape) and (max-height: 560px) {
+  .phone main { grid-template-rows: 1fr; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+  .audio { grid-template-columns: 1fr; grid-template-rows: repeat(2, 1fr); }
+  .audio button { font-size: clamp(16px, 4vh, 27px); }
+}

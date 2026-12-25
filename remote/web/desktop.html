@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mic Cue 電腦控制台</title>
+  <link rel="stylesheet" href="/remote.css">
+  <script src="/desktop.js" defer></script>
+</head>
+<body class="desktop">
+  <h1>Mic Cue 簡報遙控</h1>
+  <p id="status" role="status">正在連線…</p>
+  <img id="qr" alt="手機遙控配對 QR Code" width="300" height="300" hidden>
+  <p id="phone-status" role="status">等待手機配對</p>
+  <button type="button" id="reset" disabled>切斷手機並更新配對碼</button>
+  <ol>
+    <li>在 Chrome 開啟要投影的 Google 簡報。</li>
+    <li>按 Chrome 工具列的「Mic Cue 簡報遙控」，確認圖示顯示 ON，再開始投影。</li>
+    <li>讓 iPhone 加入同一個區域網路，掃描上方 QR Code 並使用 Safari 開啟。演出時請保留此控制台分頁。</li>
+  </ol>
+</body>
+</html>
